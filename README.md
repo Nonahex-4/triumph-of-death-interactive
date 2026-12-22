@@ -16,9 +16,14 @@ https://nonahex-4.github.io/triumph-of-death-interactive/
 
 Kopia obrazu jest wbudowana w plik, więc strona działa też prosto z dysku.
 
+> **Uwaga:** strona zawiera migotanie, błyski i nagłe dźwięki.
+
 ## Co jest w środku
 
-- 14 miejsc na obrazie ze zbliżeniem, własnym dźwiękiem i komentarzem
+- 14 scen ze zbliżeniem, własnym dźwiękiem i komentarzem
+- licznik odkrytych scen
+- ogień z poświatą i odbiciem w wodzie, dym, mgła i burza nad morzem
+- kursor jako płomień świecy, który oświetla fakturę farby
 - rozkład obrazu, który osiąga maksimum po 6 minutach
 - bicie serca, które z czasem przyspiesza
 - zakłócenia obrazu, popiół, wrony i żar w oczodołach
@@ -30,11 +35,16 @@ Kopia obrazu jest wbudowana w plik, więc strona działa też prosto z dysku.
 
 | Akcja | Efekt |
 | --- | --- |
-| Ruch myszy lub dotyk | rozglądanie się i odkrywanie miejsc |
+| Ruch myszy | rozglądanie się i odkrywanie scen |
 | Kliknięcie | fala na obrazie |
-| `M` lub przycisk ♪ | dźwięk włącz / wyłącz |
+| Przeciągnięcie palcem | przesuwanie obrazu na telefonie |
+| Dotknięcie | otwarcie sceny na telefonie |
+| `←` `→` | poprzednia / następna scena |
+| `Esc` | zamknięcie kartki |
+| `F` | pełny ekran |
+| `M` | dźwięk włącz / wyłącz |
 | `G` | przyspiesz gnicie o minutę |
-| `R` | rozkład od początku |
+| `R` | gnicie od początku |
 | `D` | podgląd aktywnych stref |
 
 Parametr `?t=300` w adresie zaczyna od 300. sekundy.
@@ -62,4 +72,4 @@ Pieter Bruegel starszy, *Triumf śmierci*, ok. 1562, olej na desce, 117 × 162 c
 
 ## Licencja
 
-Kod na licencji MIT, szczegóły w pliku [LICENSE](LICENSE). Obraz Bruegla należy do domeny publicznej.
+Kod na licencji MIT, szczegóły w pliku [LICENSE](LICENSE). Obraz Bruegla należy do domeny publicznej. Fonty EB Garamond i Grenze Gotisch są na licencji SIL Open Font License 1.1.
