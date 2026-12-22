@@ -4,6 +4,10 @@ Interaktywny, animowany obraz Pietera Bruegla starszego (ok. 1562, Prado, Madryt
 
 Całość to jeden plik HTML, bez bibliotek i bez instalacji.
 
+https://nonahex-4.github.io/triumph-of-death-interactive/
+
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/9abe2f3d-d656-4ac7-a0aa-8dba23dbcb2e" />
+
 ## Uruchomienie
 
 1. Otwórz `index.html` w przeglądarce.
