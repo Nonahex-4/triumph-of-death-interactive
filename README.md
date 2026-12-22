@@ -29,7 +29,7 @@ Kopia obrazu jest wbudowana w plik, więc strona działa też prosto z dysku.
 | Ruch myszy lub dotyk | rozglądanie się i odkrywanie miejsc |
 | Kliknięcie | fala na obrazie |
 | `M` lub przycisk ♪ | dźwięk włącz / wyłącz |
-| `]` | minuta rozkładu do przodu |
+| `G` | przyspiesz gnicie o minutę |
 | `R` | rozkład od początku |
 | `D` | podgląd aktywnych stref |
 
